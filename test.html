@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Dropdown Example</title>
+</head>
+<body>
+
+    <h2>Select Your Favorite Fruit</h2>
+
+    <!-- Dropdown list -->
+    <label for="fruits">Choose a fruit:</label>
+    <select id="fruits" name="fruits">
+        <option value="">--Select--</option> <!-- Default placeholder -->
+        <option value="apple">Apple</option>
+        <option value="banana">Banana</option>
+        <option value="mango">Mango</option>
+        <option value="orange">Orange</option>
+    </select>
+
+    <br><br>
+
+    <!-- Submit button -->
+    <!-- <button onclick="showSelection()">Submit</button> -->
+
+    <p id="result"></p>
+
+    <!-- <script>
+        // Function to display selected value
+        function showSelection() {
+            const fruit = document.getElementById("fruits").value;
+            const result = document.getElementById("result");
+
+            if (fruit) {
+                result.textContent = "You selected: " + fruit;
+            } else {
+                result.textContent = "Please select a fruit.";
+            }
+        }
+    </script> -->
+
+</body>
+</html>

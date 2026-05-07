@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <title>Google_clone</title>
+</head>
+
+<body>
+  <div class="dark_mode" id="dark_modeId">
+    <header>
+      <div>
+        <div class="top-bar">
+          <div class="top-left">
+            <button id="top-left1">About</button>
+            <button id="top-left2">Store</button>
+          </div>
+          <div class="top-right">
+            <div class="top-right1">
+              <button id="themeToggle">
+                <i class="fas fa-moon"></i>
+              </button>
+              <button id="top-right1">Gmail</button>
+              <button id="top-right3">Images</button>
+            </div>
+            <div class="top-right2">
+              <svg id="flask" class="top-right2
+                focusable=" false" height="21px" viewBox="0 -960 960 960" width="24px">
+                <path
+                  d="M209-120q-42 0-70.5-28.5T110-217q0-14 3-25.5t9-21.5l228-341q10-14 15-31t5-34v-110h-20q-13 0-21.5-8.5T320-810q0-13 8.5-21.5T350-840h260q13 0 21.5 8.5T640-810q0 13-8.5 21.5T610-780h-20v110q0 17 5 34t15 31l227 341q6 9 9.5 20.5T850-217q0 41-28 69t-69 28H209Zm221-660v110q0 26-7.5 50.5T401-573L276-385q-6 8-8.5 16t-2.5 16q0 23 17 39.5t42 16.5q28 0 56-12t80-47q69-45 103.5-62.5T633-443q4-1 5.5-4.5t-.5-7.5l-78-117q-15-21-22.5-46t-7.5-52v-110H430Z">
+                </path>
+              </svg>
+              <img id="google_app_logo" src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\dots-9-svgrepo-com.svg">
+              <label for="google-tooltip" id="google-apps-tooltip">
+                <div id="google-tooltip">
+                  <div class="container text-center">
+                    <div class="row">
+                      <div class="col" id="Account_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\acc.png" alt="Account Icon" style="width:30px; height:30px ">
+                        <br>
+                        Account
+                      </div>
+                      <div class="col" id="Search_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\google-icon.png" alt="Search Icon" style="width:30px; height:30px;">
+                        <br>
+                        Search
+                      </div>
+                      <div class="col" id="Maps_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\maps-icon.png" alt="Maps Icon" style="width:30px; height:30px;">
+                        <br>
+                        Maps
+                      </div>
+                      <div class="col" id="YouTube_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\youtube-icon.png" alt="YouTube Icon" style="width:30px; height:30px;">
+                        <br>
+                        YouTube
+                      </div>
+                      <div class="col" id="News_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\news-icon.png" alt="News Icon" style="width:30px; height:30px;">
+                        <br>
+                        News
+                      </div>
+                      <div class="col" id="Gmail_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\gmail-icon.jpg" alt="Gmail Icon" style="width:30px; height:30px;">
+                        <br>
+                        Gmail
+                      </div>
+                      <div class="col" id="Meet_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\meet-icon.jpg" alt="Meet Icon" style="width:30px; height:30px;">
+                        <br>
+                        Meet
+                      </div>
+                      <div class="col" id="Chat_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\chat-icon.png" alt="Chat Icon" style="width:30px; height:30px;">
+                        <br>
+                        Chat
+                      </div>
+                      <div class="col" id="Contacts_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\contacts-icon.png" alt="Contacts Icon" style="width:30px; height:30px;">
+                        <br>
+                        contacts
+                      </div>
+                      <div class="col" id="Drive_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\drive-icon.png" alt="Drive Icon" style="width:30px; height:30px;"> 
+                        <br>
+                        Drive
+                      </div>
+                      <div class="col" id="Calendar_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\calendar-icon.png" alt="Calendar Icon" style="width:30px; height:30px;">
+                        <br>
+                        Calendar
+                      </div>
+                      <div class="col" id="play_icon">
+                        <img src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\play-icon.png" alt="Play Icon" style="width:30px; height:30px;">
+                        <br>
+                        Play
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </label>
+              <button id="sign-in-btn">Sign in</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="Google">
+      <img id="Google_logo" src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\googlelogo_color_272x92dp.png" alt="Google Logo" />
+    </div>
+    <div>
+      <div class="search-box">
+        <div class="plus-icon">
+          <i class="fa fa-plus" aria-hidden="true" id="plusIcon"></i>
+        </div>
+
+        <input id="searchInput" type="text" style="border: none; width: 24rem; outline: none; font-size: 1.1rem" />
+
+        <div class="right-icons" style="display: flex">
+          <div class="right-side-mic">
+            <i class="fa fa-microphone" aria-hidden="true"></i>
+          </div>
+          <div class="right-side-cam">
+            <i class="fa fa-camera" aria-hidden="true"></i>
+          </div>
+          <div id="ai-mode-btn">
+            <i class="fa fa-search" aria-hidden="true"></i>
+            AI Mode
+          </div>
+        </div>
+      </div>
+      <label class="plus-dropdown" for="uploadSelect">
+        <div id="uploadSelect" class="upload-dropdown">
+          <ul> Upload Image</ul>
+          <ul>Upload file</ul>
+        </div>
+      </label>
+      <div class="buttons">
+        <button id="searchBtn">Google Search</button>
+        <button id="button2"> I'm Feeling Lucky</button>
+      </div>
+    </div>
+    <div class="languages">
+      <p>Google offered in:
+        <a href=" ">हिन्दी</a>
+        <a href=" ">বাংলা</a>
+        <a href=" ">తెలుగు</a>
+        <a href=" ">मराठी</a>
+        <a href=" ">தமிழ்</a>
+        <a href=" ">ગુજરાતી</a>
+        <a href=" ">ಕನ್ನಡ</a>
+        <a href=" ">മലയാളം</a>
+        <a href=" ">ਪੰਜਾਬੀ</a>
+      </p>
+
+    </div>
+
+    <div class="page-bottom">
+      <div>
+        <div style="margin-bottom: 0.5rem; margin-left: 2.5rem">
+          <p>India</p>
+        </div>
+
+        <div class="footer-links1">
+          <ul id="ads" style="cursor: pointer;">
+            Advertising
+          </ul>
+          <ul id="business" style="cursor: pointer;">
+            Business
+          </ul>
+          <ul id="howSearchWorks" style="cursor: pointer;">
+            How Search works
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-links2">
+        <ul id="privacy" style="cursor: pointer;">
+          Privacy
+        </ul>
+        <ul id="terms" style="cursor: pointer;">
+          Terms
+        </ul>
+        <ul id="settings" style="cursor: pointer;">
+          Settings
+        </ul>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ------- ------- ------- ------- ------- ------- ------- ------- ------- ------- -->
+
+
+  <div class="light_mode" id="light_modeId">
+
+    <header>
+      <div>
+        <div class="top-bar">
+          <div class="top-left">
+            <button id="top-left1" style="background: border-box; color: white;">About</button>
+            <button id="top-left2" style="background: border-box; color: white;">Store</button>
+          </div>
+          <div class="top-right">
+            <div class="top-right1">
+              <button id="themeToggle2">
+                <i class="fas fa-sun"></i>
+              </button>
+              <button id="top-right1" style="background: border-box; color: white;">Gmail</button>
+              <button id="top-right3" style="background: border-box; color: white;">Images</button>
+            </div>
+            <div class="top-right2">
+              <svg id="flask" class="top-right2
+                focusable=" false" height="21px" viewBox="0 -960 960 960" width="24px">
+                <path
+                  d="M209-120q-42 0-70.5-28.5T110-217q0-14 3-25.5t9-21.5l228-341q10-14 15-31t5-34v-110h-20q-13 0-21.5-8.5T320-810q0-13 8.5-21.5T350-840h260q13 0 21.5 8.5T640-810q0 13-8.5 21.5T610-780h-20v110q0 17 5 34t15 31l227 341q6 9 9.5 20.5T850-217q0 41-28 69t-69 28H209Zm221-660v110q0 26-7.5 50.5T401-573L276-385q-6 8-8.5 16t-2.5 16q0 23 17 39.5t42 16.5q28 0 56-12t80-47q69-45 103.5-62.5T633-443q4-1 5.5-4.5t-.5-7.5l-78-117q-15-21-22.5-46t-7.5-52v-110H430Z">
+                </path>
+              </svg>
+              <img id="google_app_logo" src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\dots-9-svgrepo-com.svg">
+              <label for="google-tooltip" id="google-apps-tooltip">
+                <div id="google-tooltip">
+                  <div class="container text-center">
+                    <div class="row">
+                      <div class="col" id="Account_icon" style="background: border-box; color: white;">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                        <br>
+                        Account
+                      </div>
+                      <div class="col" id="Search_icon" style="background: border-box; color: white;">
+                        <i class="fa-brands fa-google"></i>
+                        <br>
+                        Search
+                      </div>
+                      <div class="col" id="Maps_icon" style="background: border-box; color: white;">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <br>
+                        Maps
+                      </div>
+                      <div class="col" id="YouTube_icon" style="background: border-box; color: white;">
+                        <i class="fa-brands fa-youtube"></i>
+                        <br>
+                        YouTube
+                      </div>
+                      <div class="col" id="News_icon" style="background: border-box; color: white;">
+                        <i class="fa-solid fa-envelopes-bulk"></i>
+                        <br>
+                        News
+                      </div>
+                      <div class="col" id="Gmail_icon" style="background: border-box; color: white;">
+                        <i class="fa-solid fa-envelope"></i>
+                        <br>
+                        Gmail
+                      </div>
+                      <div class="col" id="Meet_icon" style="background: border-box; color: white;">
+                        <i class="fa-solid fa-video"></i>
+                        <br>
+                        Meet
+                      </div>
+                      <div class="col" id="Chat_icon" style="background: border-box; color: white;">
+                        <i class="fa-regular fa-message"></i>
+                        <br>
+                        Chat
+                      </div>
+                      <div class="col" id="Contacts_icon" style="background: border-box; color: white;">
+                        <i class="fa-solid fa-user"></i>
+                        <br>
+                        contacts
+                      </div>
+                      <div class="col" id="Drive_icon" style="background: border-box; color: white;">
+                        <i class="fa-brands fa-google-drive"></i>
+                        <br>
+                        Drive
+                      </div>
+                      <div class="col" id="Calendar_icon" style="background: border-box; color: white;">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <br>
+                        Calendar
+                      </div>
+                      <div class="col" id="play_icon" style="background: border-box; color: white;">
+                        <i class="fa-brands fa-google-play"></i>
+                        <br>
+                        Play
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </label>
+              <button id="sign-in-btn">Sign in</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="Google">
+      <img id="Google_logo" src="C:\Users\ANUSHKA\OneDrive\Desktop\Google\images\googlelogo_color_272x92dp.png" alt="Google Logo" />
+    </div>
+    <div>
+      <div class="search-box">
+        <div class="plus-icon" style="background: border-box; color: white;">
+          <i class="fa fa-plus" aria-hidden="true" id="plusIcon"></i>
+        </div>
+
+        <input id="searchInput1" type="text"
+          style="border: none; width: 24rem; outline: none; font-size: 1.1rem; background: border-box; color: white;" />
+
+        <div class="right-icons" style="display: flex">
+          <div class="right-side-mic" style="background: border-box; color: white;">
+            <i class="fa fa-microphone" aria-hidden="true"></i>
+          </div>
+          <div class="right-side-cam" style="background: border-box; color: white;">
+            <i class="fa fa-camera" aria-hidden="true"></i>
+          </div>
+          <div id="ai-mode-btn" style="background: border-box; color: white;">
+            <i class="fa fa-search" aria-hidden="true"></i>
+            AI Mode
+          </div>
+        </div>
+      </div>
+      <label class="plus-dropdown" for="uploadSelect">
+        <div id="uploadSelect" class="upload-dropdown">
+          <ul style="background: border-box; color: white;"> Upload Image</ul>
+          <ul style="background: border-box; color: white;">Upload file</ul>
+        </div>
+      </label>
+      <div class="buttons">
+        <button id="searchBtn" style="background: border-box; color: white;">Google Search</button>
+        <button id="button2" style="background: border-box; color: white;"> I'm Feeling Lucky</button>
+      </div>
+    </div>
+    <div class="languages" style="background: border-box; color: white;">
+      <p style="background: border-box; color: white;">Google offered in:
+        <a href=" ">हिन्दी</a>
+        <a href=" ">বাংলা</a>
+        <a href=" ">తెలుగు</a>
+        <a href=" ">मराठी</a>
+        <a href=" ">தமிழ்</a>
+        <a href=" ">ગુજરાતી</a>
+        <a href=" ">ಕನ್ನಡ</a>
+        <a href=" ">മലയാളം</a>
+        <a href=" ">ਪੰਜਾਬੀ</a>
+      </p>
+
+    </div>
+
+    <div class="page-bottom">
+      <div>
+        <div style="margin-bottom: 0.5rem; margin-left: 2.5rem; background: border-box; color: white;">
+          <p>India</p>
+        </div>
+
+        <div class="footer-links1" style="background: border-box; color: white;">
+          <ul id="ads" style="cursor: pointer;">
+            Advertising
+          </ul>
+          <ul id="business" style="cursor: pointer;">
+            Business
+          </ul>
+          <ul id="howSearchWorks" style="cursor: pointer;">
+            How Search works
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-links2" style="background: border-box; color: white;">
+        <ul id="privacy" style="cursor: pointer;">
+          Privacy
+        </ul>
+        <ul id="terms" style="cursor: pointer;">
+          Terms
+        </ul>
+        <ul id="settings" style="cursor: pointer;">
+          Settings
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
